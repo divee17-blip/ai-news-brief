@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "range": "12월 3~6일 (X 수집 실패·로그인 필요)",
+  "sources": {"X": 0, "웹": 8},
+  "headline": [
+    "힉스필드 'Higgsline' 공개 — 키프레임은 손으로, 중간 프레임은 AI, 모든 프레임 다시 그리기 가능(12월 11일 출시)",
+    "유튜브, 완전 AI 생성 음악을 구독 수익 배분에서 제외하고 AI 보컬 모사 탐지 도입",
+    "구글 Flow, 12월 5일부로 Veo 3.1 Fast·Quality와 Omni Flash 1.1 종료 — 남은 건 Omni Flash 1.2·Veo 3.1 Lite"
+  ],
+  "items": [
+    {
+      "category": "영상",
+      "title": "힉스필드 'Higgsline' — AI가 중간 프레임을 그리고 손으로 덧그리는 2D 애니메이션 앱",
+      "summary": "힉스필드가 SIGGRAPH Asia(쿠알라룸푸르)에서 2D 애니메이션 앱 Higgsline을 공개했다. 작가가 키프레임을 그리면 AI가 인비트윈을 생성하고, 어떤 프레임이든 같은 브러시로 다시 그리거나 새 키 드로잉을 넣어 구간을 재생성할 수 있다. 이 앱으로 만든 9분 단편 'REC'는 3주, 약 9만 달러가 들었다고 하며, 웹·데스크톱 출시는 12월 11일, 이후 아이패드판이 나온다.",
+      "source": "Animation World Network",
+      "url": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
+      "posted": "2026-12-03"
+    },
+    {
+      "category": "영상",
+      "title": "힉스필드 'Editing Room' — 실제 촬영 영상을 새 앵글로 다시 생성",
+      "summary": "업로드한 실제 영상(최대 10분)을 샷 단위로 자동 분할한 뒤 Change angle·Move camera·Relight·Swap person·Change location·Edit with prompt 6가지 도구로 원하는 구간만 바꾸는 브라우저 편집기다. 앵글·카메라무빙·리라이트는 한 샷 안 2~15초, 인물·장소 교체와 프롬프트 편집은 최대 30초까지이고 편집을 겹쳐 쌓을 수 있다. 기사 기준 Change angle은 초당 480p 3·720p 7·1080p 16크레딧(발표는 11월 30일).",
+      "source": "Trendblog",
+      "url": "https://trendblog.net/higgsfield-launches-editing-room-an-ai-tool-that-re-shoots-real-video-from-new-camera-angles/",
+      "posted": "2026-12-04"
+    },
+    {
+      "category": "사운드",
+      "title": "힉스필드 MCP에 'Sound Effects'(/sfx) 스킬 추가",
+      "summary": "기존 영상의 충돌·움직임·컷마다 맞는 효과음을 정확한 프레임에 배치하고, 업로드할 플랫폼에 맞춰 마스터링하는 스킬이 12월 5일 힉스필드 MCP 스킬 목록에 올라왔다. 영상 원래 오디오는 유지하고 화면 텍스트를 포함한 시각 이벤트를 모두 매핑하도록 되어 있어, 클로드에서 영상 후반 효과음 작업을 맡길 때 참고할 만하다.",
+      "source": "Aliteq",
+      "url": "https://aliteq.com/higgsfield-mcp",
+      "posted": "2026-12-05"
+    },
+    {
+      "category": "영상",
+      "title": "구글 Flow, Veo 3.1 Fast·Quality·Omni Flash 1.1 종료(12월 5일)",
+      "summary": "구글 Flow 도움말에 따르면 12월 5일 Veo 3.1 Fast, Veo 3.1 Quality, Omni Flash 1.1이 종료되고 Omni Flash 1.2와 Veo 3.1 Lite가 남는다. Veo 3.1 Lite는 720p·4/6/8초 기본용이며 영상 편집·연장은 지원하지 않는다. 영상 연장·업스케일은 Google AI 구독자가 Omni Flash 1.2로만 가능하고, Omni 360p는 720p 대비 1/3 크레딧이다.",
+      "source": "Google Flow 도움말",
+      "url": "https://support.google.com/flow/answer/16352836?hl=en",
+      "posted": "2026-12-05"
+    },
+    {
+      "category": "영상",
+      "title": "클링 AI, 영상 생성 워크플로에 돌비 비전(HDR) 통합",
+      "summary": "클링 AI가 돌비 비전을 영상 생성 워크플로에 넣었다고 발표했다. AI 영상 생성 플랫폼에 돌비 비전이 들어간 것은 처음이며, 완성된 영상에 클릭 한 번으로 적용해 하이라이트·암부·색을 강화하고 돌비 비전 지원 기기·플랫폼에서 볼 수 있다. 적용 플랜·지역 등 세부 조건은 원문에 나오지 않는다.",
+      "source": "MediaNews4U",
+      "url": "https://www.medianews4u.com/kling-ai-integrates-dolby-vision-into-ai-video-creation-workflow/",
+      "posted": "2026-12-03"
+    },
+    {
+      "category": "이미지",
+      "title": "미드저니, V9 이미지 모델 '레이팅 파티' 시작",
+      "summary": "미드저니가 V9 이미지 모델 마무리 단계라며 midjourney.com/rank-v9에서 두 이미지 중 더 아름다운 쪽을 고르는 평가 참여를 요청했다. 평가 이미지는 출시될 모델을 대표하지 않는다고 밝혔다. 직전 업데이트로는 11월 25일 애니 모델 Niji 8 출시가 있다.",
+      "source": "Midjourney 업데이트",
+      "url": "https://www.midjourney.com/updates",
+      "posted": "2026-12-04"
+    },
+    {
+      "category": "사운드",
+      "title": "유튜브, 완전 AI 생성 음악 구독 수익 제외·AI 보컬 모사 탐지 도입",
+      "summary": "유튜브가 완전 AI 생성 음악을 구독 수익 배분 풀에서 제외하고(광고 수익은 가능), 아티스트 목소리를 흉내 낸 AI 콘텐츠를 탐지해 삭제 요청 또는 유지를 고를 수 있게 한다. 저품질 AI 음악은 추천 노출을 줄이고, AI가 크게 관여한 곡에는 유튜브 뮤직에서 라벨을 붙인다. AI 음악 자체를 금지하지는 않으며, Lyria 등 AI를 보조로 쓴 음악은 수익·추천 대상이라고 밝혔다.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+      "posted": "2026-12-04"
+    },
+    {
+      "category": "영상",
+      "title": "DomoAI, 노래 한 곡을 뮤직비디오로 만드는 InkoAI 에이전트 'Music Video Skill'",
+      "summary": "자기 곡을 올리면 컨셉·캐릭터·장면→스토리보드 승인→생성 순으로 한 대화 안에서 뮤직비디오를 완성하는 스킬이다. 샷 길이와 전환을 곡 리듬에 맞추고, 다국어 립싱크와 가사 자막, 개별 샷만 다시 만들기(이전 버전 보존)를 지원하며 단계마다 승인을 받는다. InkoAI 에이전트의 아홉 번째 스킬로 domoai.app/agent에서 바로 쓸 수 있다.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/domoais-inkoai-agent-now-turns-a-song-into-a-music-video-in-one-chat-302957875.html",
+      "posted": "2026-12-04"
+    }
+  ]
+}
