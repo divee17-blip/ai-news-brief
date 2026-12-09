@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09",
+  "range": "12월 7~8일 (X 수집 실패·로그인 필요)",
+  "sources": {"X": 0, "웹": 11},
+  "headline": [
+    "구글 나노바나나 3 공개 — 레이어 분리·투명 배경·SVG 내보내기, 최대 8K 업스케일(Gemini·Flow·API·Adobe·Figma)",
+    "알리바바 HappyWan 출시 — 한 번에 45초 영상, 참조 자료 최대 70개, 런웨이·fal에서 바로 사용",
+    "Vidu S3 오픈 웨이트 공개 — 소비자 GPU용 1080p 실시간 아바타·편집·게임 모델(미국 등은 서면 허가 필요)"
+  ],
+  "items": [
+    {
+      "category": "이미지",
+      "title": "구글 '나노바나나 3' 공개 — 객체 분리·레이어·투명 배경, 8K 업스케일",
+      "summary": "구글이 '가장 정밀한 이미지 모델'이라며 나노바나나 3를 발표했다. 탭이나 프롬프트로 객체를 분리하고, 이미지를 레이어로 나누고, 투명 배경과 멀티턴 일관성을 지원한다. 기본 출력은 1K·2K이고 4K·8K 업스케일이 가능하며 Gemini 앱·Google Flow·Gemini API와 Adobe·Figma에 순차 배포된다.",
+      "source": "Google 블로그",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "posted": "2026-12-08"
+    },
+    {
+      "category": "이미지",
+      "title": "나노바나나 3 API 세부 — 3~6장 레이어 분리·레이어드 SVG·Thinking 레벨",
+      "summary": "The Decoder에 따르면 완성 이미지를 3~6개 레이어로 나누고, RGBA PNG 투명 배경과 레이어드 SVG를 내보낸다. API 모델 ID는 gemini-nano-banana-3, Thinking 레벨은 minimal·medium(기본)·high이며 이미지 출력 가격은 100만 토큰당 30달러로 적혀 있다. 모델 카드에는 1K에서 작은 글씨가 흐려지는 약점이 명시돼 있어, 글자 들어간 작업은 2K 이상이 안전하다.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model",
+      "posted": "2026-12-08"
+    },
+    {
+      "category": "이미지",
+      "title": "Google Flow에 나노바나나 3 + 새 이미지 편집기·Flow Tools 8종",
+      "summary": "Flow에 나노바나나 3가 들어오면서 새 이미지 편집기와 Flow Tools 8종이 추가됐다. 참조 이미지 최대 14장, Style Packs, 네이티브 투명 배경, 레이어 추출을 지원하고 편집기에서 최대 5장을 일괄 편집할 수 있다. 편집기와 Flow Tools는 웹 전용이다.",
+      "source": "Google Labs 블로그",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+      "posted": "2026-12-08"
+    },
+    {
+      "category": "이미지",
+      "title": "Gemini 앱 이미지 화면 개편 — 참조 이미지로 '내 스타일' 만들고 @이름으로 호출",
+      "summary": "Gemini 앱에서 참조 이미지로 커스텀 스타일을 만들어 @stylename 형식으로 적용할 수 있다. 한 번에 최대 4장(Google AI Pro·Ultra는 최대 10장)을 만들고, 캔버스의 개별 객체를 골라 편집하거나 투명 배경으로 생성할 수 있다. 결과물에는 SynthID 워터마크와 C2PA 콘텐츠 자격증명이 붙는다.",
+      "source": "Google 블로그",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+      "posted": "2026-12-08"
+    },
+    {
+      "category": "이미지",
+      "title": "런웨이에 나노바나나 3 탑재 — 14개 화면비, 최대 8K",
+      "summary": "런웨이 체인지로그에 따르면 나노바나나 3가 런웨이에서 바로 쓸 수 있게 됐다. 텍스트·이미지→이미지, 투명 배경, 마스크 편집, 업스케일, 레이어, 편집 가능한 SVG를 지원하고 14개 화면비로 최대 8K까지 생성한다. 유료 플랜 대상.",
+      "source": "Runway Changelog",
+      "url": "https://runway.com/changelog",
+      "posted": "2026-12-08"
+    },
+    {
+      "category": "영상",
+      "title": "알리바바 'HappyWan' — 한 번에 45초 영상, 참조 자료 70개",
+      "summary": "알리바바 ATH 멀티모달 생성 랩이 만든 HappyWan은 한 번의 생성으로 최대 45초 영상을 뽑고, 참조 자료를 최대 70개(이미지 50·영상 10·오디오 10)까지 받는다. 타임스탬프 기반 부분 편집도 된다. 표준 API 가격은 초당 480P 0.3위안(0.045달러)·720P 0.6위안·1080P 1.2위안.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+      "posted": "2026-12-08"
+    },
+    {
+      "category": "영상",
+      "title": "HappyWan, Wan 3.0 대비 50% 길어진 원테이크 — 알리바바 스스로 밝힌 한계도",
+      "summary": "Digital Trends는 45초 단일 생성이 8월 Wan 3.0보다 50% 늘어난 것이라고 전했다. HappyWan 웹사이트·Qwen 앱·Alibaba Cloud·런웨이·fal에서 쓸 수 있다. 알리바바는 샷 간 공간 일관성과 인물 동선(블로킹)은 아직 개선 여지가 있다고 밝혀, 긴 원테이크라도 컷 사이 연결은 확인이 필요하다.",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/alibabas-new-ai-video-model-fixes-choppy-scene-transitions-with-45-second-single-take-clips/",
+      "posted": "2026-12-08"
+    },
+    {
+      "category": "영상",
+      "title": "런웨이, HappyWan·HappyWan Prime 전 플랜 개방",
+      "summary": "런웨이 체인지로그에 HappyWan과 HappyWan Prime이 모든 플랜에 열렸다고 올라왔다. 런웨이는 'Seedance 2.5 수준 품질을 더 빠르고 저렴하게'라고 소개했다. 씨댄스 2.5와 비교 테스트해 볼 만한 선택지.",
+      "source": "Runway Changelog",
+      "url": "https://runway.com/changelog",
+      "posted": "2026-12-07"
+    },
+    {
+      "category": "영상",
+      "title": "Vidu S3 오픈 웨이트 공개 — 소비자 GPU에서 1080p 실시간 영상",
+      "summary": "성수커지(Shengshu)가 실시간 영상 상호작용·편집·코드 기반 게임 제작용 오픈 모델군 Vidu S3를 공개했다. S3-Avatar·S3-Editing·S3-Game 3종이며 가중치는 12월 7일 Hugging Face, 코드는 GitHub에 올라왔다. 라이선스는 미국 등 일부 시장에서 서면 허가 없이는 사용을 제외한다.",
+      "source": "TokenPost",
+      "url": "https://www.tokenpost.com/news/technology/70889",
+      "posted": "2026-12-07"
+    },
+    {
+      "category": "사운드",
+      "title": "일레븐랩스 Flows에 Studio(멀티트랙 타임라인)·Voice Design 노드 추가",
+      "summary": "새 Studio 노드는 Flows 캔버스 안에서 영상·이미지·오디오·텍스트 노드를 멀티트랙 타임라인에 배치하며, Flows Agent가 텍스트 설명만으로 타임라인 전체를 만들고 고칠 수 있다. Voice Design 노드는 텍스트 프롬프트나 캐릭터 이미지 한 장으로 새 목소리를 만든다. 가격·플랜 제한은 언급되지 않았다.",
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/elevenlabs-adds-studio-video-editing-and-voice-design-to-flows",
+      "posted": "2026-12-07"
+    },
+    {
+      "category": "사운드",
+      "title": "수노, '사람이 관여한 곡' 라벨·Liner Notes 도입 예고",
+      "summary": "수노가 '어느 정도 사람이 관여한' 트랙에 라벨을 붙일 계획이다. 프롬프트를 두 번 이상 써서 만든 곡은 사람 관여로 보며, 수노 트랙의 80% 이상이 커스텀 모드를 쓴다고 한다. 옵트인 방식의 읽기 전용 'Liner Notes' 링크와 'Human-authored' 배지도 예고했지만 출시일은 밝히지 않았다.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/suno-human-involvement-label-ai-music",
+      "posted": "2026-12-08"
+    }
+  ]
+}
