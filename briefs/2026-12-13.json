@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "range": "12월 11~12일 (X 수집 실패·로그인 필요)",
+  "sources": {
+    "X": 0,
+    "웹": 5
+  },
+  "headline": [
+    "힉스필드 씨댄스 2.5에 '480p Draft' 화질 옵션 — 초안으로 뽑고 마음에 들면 1080p 업스케일",
+    "ACE Music V1 Flash 오픈 공개 — 최대 10분·48kHz 스테레오·30개 언어 노래, 8GB GPU, ComfyUI 기본 지원",
+    "나노바나나 3 실전 사례 모음 — 만화 마무리·Live2D 60초 리깅·해피완 영상화·4방향 뷰→3D"
+  ],
+  "items": [
+    {
+      "category": "영상",
+      "title": "씨댄스 2.5 'Draft Mode'가 화질 옵션으로 통합 — 480p Draft → 1080p 업스케일",
+      "summary": "힉스필드에서 Draft Mode가 별도 모델이 아니라 씨댄스 2.5의 Quality 설정 안으로 들어왔다. 720p·1080p·4K 옆의 '480p Draft'를 골라 싸게 초안을 뽑고, 마음에 드는 초안은 1080p로 업스케일할 수 있다. 컷 구도·동작을 여러 번 시험해 보는 단계에서 크레딧을 아끼기 좋다.",
+      "source": "Higgsfield 체인지로그",
+      "url": "https://higgsfield.ai/creator-hub/changelog/2026-12",
+      "posted": "2026-12-11"
+    },
+    {
+      "category": "영상",
+      "title": "힉스필드 Supercomputer에 GPT-6.3 Astra — 말로 설명해 영상 편집",
+      "summary": "힉스필드 체인지로그에 따르면 Supercomputer에 들어온 OpenAI GPT-6.3 Astra는 첨부 파일을 보고 들을 수 있고, 바꿀 내용을 설명하면 영상을 편집할 수도 있다. 언어 모델이지만 영상 수정 요청을 한 창에서 처리할 수 있다는 점에서 참고할 만하다.",
+      "source": "Higgsfield 체인지로그",
+      "url": "https://higgsfield.ai/creator-hub/changelog/2026-12",
+      "posted": "2026-12-11"
+    },
+    {
+      "category": "사운드",
+      "title": "ACE Music V1 Flash 오픈 공개 — 설명+가사로 최대 10분 노래, ComfyUI 기본 지원",
+      "summary": "설명과(선택) 가사를 넣으면 최대 10분, 48kHz 스테레오, 30개 언어 보컬 또는 연주곡을 만드는 2B 오픈 음악 모델이다. 8GB 노트북 GPU에서도 돌아가고 ComfyUI에 공식 템플릿이 붙었으며, 레퍼런스 오디오·스템·보이스 클로닝은 별도 데스크톱 앱에서 쓴다. 가중치는 커뮤니티 라이선스로 연매출 50만 달러 미만이면 상업 이용 무료.",
+      "source": "ComfyUI Wiki",
+      "url": "https://comfyui-wiki.com/en/news/2026-12-11-ace-music-v1-flash",
+      "posted": "2026-12-11"
+    },
+    {
+      "category": "이미지",
+      "title": "나노바나나 3 실전 사례 모음 — 만화 마무리, Live2D 자동 리깅, 해피완 영상화, 3D 변환",
+      "summary": "12월 8일 나온 나노바나나 3를 실제로 써 본 사례를 정리한 기사다. 러프와 레퍼런스로 만화 페이지를 한 번에 마무리하고, LivLiv의 'LivLiv-R3-NB'로 일러스트 한 장을 약 60초 만에 움직이는 캐릭터로 만들며, 만든 이미지를 힉스필드 해피완에 짧은 프롬프트로 넘겨 영상화하는 흐름이 소개됐다. 캐릭터와 4방향 뷰를 만들어 Tripo 3.5 멀티뷰로 3D 모델을 뽑는 사례도 있다.",
+      "source": "ASCII.jp",
+      "url": "https://ascii.jp/en/elem/000/004/460/4460024/",
+      "posted": "2026-12-11"
+    },
+    {
+      "category": "이미지",
+      "title": "Direct3D-V3 1.1 — 이미지 한 장 기준으로 3D 메시 다듬기, ComfyUI 기본 노드",
+      "summary": "거친 메시와 레퍼런스 이미지 한 장으로 표면 디테일을 살리는 메시 리파인 모델이 1.1로 올라가 512·1024·1536 세 단계 체크포인트를 모두 다시 학습했다. ComfyUI 내장 노드로 돌아가며 v0.48.2보다 새 빌드(12월 12일 이후 nightly)가 필요하다. 원본 사진보다 노멀맵이나 흰 클레이 렌더를 레퍼런스로 넣으면 굴곡이 더 선명하다는 팁이 붙어 있다.",
+      "source": "ComfyUI Wiki",
+      "url": "https://comfyui-wiki.com/en/news/2026-12-12-direct3d-v3-1-1",
+      "posted": "2026-12-12"
+    }
+  ]
+}
