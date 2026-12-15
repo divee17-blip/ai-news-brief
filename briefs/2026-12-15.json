@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-15",
+ "range": "12월 13~14일 (X 수집 실패·로그인 필요)",
+ "sources": {"X": 0, "웹": 6},
+ "headline": [
+  "클링 4.5 Preview 구독자 공개 — 한 번에 최대 45초, 480p 초안→1080p Draft Mode, 18개 언어 대사·음향",
+  "ComfyUI에 클링 4.5 파트너 노드·템플릿 당일 반영 — 'Draft to Final' 노드로 초안을 1080p 완성본으로",
+  "ElevenLabs 'Impact Album' — 목소리를 잃은 음악가 7명이 보이스 클론으로 다시 노래"
+ ],
+ "items": [
+  {
+   "category": "영상",
+   "title": "클링 4.5 Preview 공개 — 한 번에 최대 45초, 저렴한 480p Draft Mode",
+   "summary": "클링 공식 블로그(12/14)에 따르면 4.5 Preview는 텍스트·이미지→영상으로 3~45초를 한 번에 생성하고, 프롬프트는 최대 16,000토큰까지 받는다. 새 Draft Mode로 480p 저가 초안을 여러 번 시험한 뒤 고른 방향만 1080p로 뽑을 수 있다. 대사·음악·효과음이 강화돼 18개 언어가 추가됐고, 구독자 대상이며 API·MCP·CLI도 지원한다.",
+   "source": "Kling AI 블로그",
+   "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+   "posted": "2026-12-14"
+  },
+  {
+   "category": "영상",
+   "title": "ComfyUI에 클링 4.5 Preview 파트너 노드 — 'Draft to Final'로 초안→1080p",
+   "summary": "공개 당일 ComfyUI에 'Kling 4.5 Text to Video', 'Image to Video', 'Draft to Final' 노드와 템플릿 2종이 들어왔다. 480p 초안은 14일 안에 같은 초안 그대로 1080p로 완성할 수 있고, 화면비는 21:9·16:9·4:3·1:1·3:4·9:16을 지원한다. 유료 API 노드라 Comfy 계정이 필요하며 초당 과금이다.",
+   "source": "ComfyUI Wiki",
+   "url": "https://comfyui-wiki.com/en/news/2026-12-14-kling-4-5-preview",
+   "posted": "2026-12-14"
+  },
+  {
+   "category": "영상",
+   "title": "H3 Temporal Upscaler 4x V2 — 빠른 움직임의 번짐을 잠재공간에서 수리",
+   "summary": "MiniMax H3용 커뮤니티 시간축 업스케일러 V2가 나왔다. 17프레임 블록 중 빠른 움직임 구간만 2·3·4배로 늘리고 2스텝(V1은 4~5스텝)으로 번짐을 고친다. 체크포인트(659MB)와 ComfyUI 노드 팩, 워크플로 3종이 함께 공개됐다.",
+   "source": "ComfyUI Wiki",
+   "url": "https://comfyui-wiki.com/en/news/2026-12-14-h3-temporal-upscaler-v2",
+   "posted": "2026-12-14"
+  },
+  {
+   "category": "사운드",
+   "title": "Fish Audio Realtime1-Mini 오픈 웨이트 — 실시간 음성 대화 에이전트용",
+   "summary": "Fish Audio가 35B(활성 3B) 오디오 추론 모델 Realtime1-Mini-Thinker와 320ms마다 말 차례를 판단하는 턴 감지기 ATD를 공개했다. 끼어들기가 되는 풀듀플렉스 음성 에이전트를 만드는 용도이며, Fish Audio Community License 1.1이고 아직 ComfyUI 노드는 없다.",
+   "source": "ComfyUI Wiki",
+   "url": "https://comfyui-wiki.com/en/news/2026-12-14-fish-realtime1-mini",
+   "posted": "2026-12-14"
+  },
+  {
+   "category": "사운드",
+   "title": "ElevenLabs 'Impact Album Vol.1' — 목소리를 잃은 음악가 7명이 보이스 클론으로 노래",
+   "summary": "ElevenMusic에 7곡짜리 앨범이 무료 플레이리스트로 공개됐다(앨범 공개 12/11). 몇 분 분량의 옛 녹음으로 만든 보이스 클론, 또는 Voice Design 목소리로 Eleven v4 노래 기능을 써서 부른 곡들이다. 짧은 원본 녹음만으로 노래 목소리를 복원한 실제 사례로 참고할 만하다.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/elevenlabs-impact-album-seven-artists-restored-voices-abbey-road",
+   "posted": "2026-12-14"
+  },
+  {
+   "category": "사운드",
+   "title": "PNK Audio, 가야금·해금·장구 가상악기 + AI '사람처럼 연주' 개발 중",
+   "summary": "국내 스타트업 PNK Audio가 녹음 샘플로 만든 국악 가상악기(VST3·AU)를 준비 중이며, 사람 연주처럼 만드는 AI 기능은 아직 개발 단계다. 사이트에는 KINZ Complete $999, JINZ·CINZ Heritage 각 $299와 텍스트→음악 도구 STUDIO가 올라와 있지만 구매는 '곧 오픈' 상태다. 국악기 사운드를 쓰는 작업에 지켜볼 만하다.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/pnk-audio-ai-virtual-korean-instruments-gayageum-haegeum-kinz",
+   "posted": "2026-12-14"
+  }
+ ]
+}
