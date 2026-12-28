@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-28",
+  "range": "12월 17~27일 (X 수집 실패·로그인 필요)",
+  "sources": {
+    "X": 0,
+    "웹": 20
+  },
+  "headline": [
+    "씨댄스 2.6 본격 제공 — 힉스필드·ComfyUI에서 4~30초, 최대 4K, 레퍼런스 50개",
+    "Suno Studio 2.1 — 영상 보며 곡 작업하는 Video Tracks, 보컬 음정 보정 Vocal Tune",
+    "ElevenLabs 립싱크 API — 찍어둔 영상의 입 모양만 새 음성에 맞춤, 최대 60분"
+  ],
+  "items": [
+    {
+      "category": "영상",
+      "title": "씨댄스 2.6, 힉스필드 입점 — 4~30초·최대 4K·레퍼런스 50개",
+      "summary": "이미지 30장·영상 10개·오디오 10개까지 레퍼런스로 받고 소리까지 함께 만든다. 소리 포함 10초 기준 720p 80크레딧, 1080p 180크레딧, 4K 320크레딧. Flash는 720p에서 62.5%, 1080p에서 66.7% 적게 든다.",
+      "source": "Higgsfield 블로그",
+      "url": "https://higgsfield.ai/blog/seedance-2-6-on-higgsfield",
+      "posted": "2026-12-18"
+    },
+    {
+      "category": "영상",
+      "title": "ComfyUI v0.50.0 — 씨댄스 2.6 Flash·Muse Video 2·Topaz 신규 업스케일러 추가",
+      "summary": "파트너 노드에 씨댄스 2.6 Flash(720p·1080p), Muse Video 2(영상 편집·연장 포함), Muse Image 2.0, Ideogram Layerize가 들어왔다. SDR을 HDR로 바꾸는 Topaz Hyperion 3과 업스케일러 Starlight 2.7·Fast 3도 추가됐다. MiniMax H3 캐릭터 교체, ACE Music+YuE2 커버곡 템플릿도 함께 나왔다.",
+      "source": "ComfyUI 체인지로그",
+      "url": "https://docs.comfy.org/changelog",
+      "posted": "2026-12-22"
+    },
+    {
+      "category": "영상",
+      "title": "ComfyUI v0.49.3 — 씨댄스 2.6 노드, 네이티브 4K 최대 30초",
+      "summary": "씨댄스 2.6을 ComfyUI 파트너 노드로 쓸 수 있게 됐다. 소리가 맞춰진 네이티브 4K 영상을 최대 30초까지 만든다. HappyWan Prime 노드에는 새 해상도 옵션이 추가됐다.",
+      "source": "ComfyUI 체인지로그",
+      "url": "https://docs.comfy.org/changelog",
+      "posted": "2026-12-18"
+    },
+    {
+      "category": "영상",
+      "title": "씨댄스 2.6 Flash 영상 편집 — 컷·카메라·대사는 두고 제품·의상·배경만 교체",
+      "summary": "Arcads가 12월 22일 Flash와 함께 영상 편집 기능을 붙였다. 원본의 카메라 움직임, 컷, 타이밍, 대사를 유지한 채 제품·의상·배경만 바꾼다. 이미 찍은 영상을 여러 버전으로 돌릴 때 참고할 만하다.",
+      "source": "Arcads 블로그",
+      "url": "https://www.arcads.ai/blog/seedance-2-6-flash-video-editing",
+      "posted": "2026-12-23"
+    },
+    {
+      "category": "영상",
+      "title": "씨댄스 2.6 요금 정리 — 15초 1080p 약 $9.33, Flash는 약 $3.06",
+      "summary": "BytePlus 정가 기준 계산이다. Flash는 출시 할인 20%를 적용하면 약 $2.45이고, 개인 사용자 할인은 2027년 1월 14일 24시(UTC+8)까지다. 12월 16일 글을 23일에 갱신한 것이며, 글쓴이가 직접 생성해 보지는 않았다고 밝혔다.",
+      "source": "Fastlane 블로그",
+      "url": "https://www.fastlane.ai/blog/seedance-2-6",
+      "posted": "2026-12-23"
+    },
+    {
+      "category": "영상",
+      "title": "씨댄스 2.6 vs 클링 4.5 Preview — 레퍼런스·4K냐, 45초 길이냐",
+      "summary": "한 번에 뽑는 길이는 씨댄스 30초, 클링 45초. 씨댄스는 네이티브 4K와 레퍼런스(이미지 30·영상 10·오디오 10)를 지원하고, 클링 4.5 Preview는 레퍼런스 묶음과 4K가 없는 대신 480p 초안 후 1080p로 마무리하는 방식이다. 컷 성격에 따라 모델을 고를 때 기준이 된다.",
+      "source": "Picsart 블로그",
+      "url": "https://picsart.com/blog/seedance-2-6-vs-kling-4-5/",
+      "posted": "2026-12-23"
+    },
+    {
+      "category": "영상",
+      "title": "제작 팁: 클링 4.5는 480p로 여러 번, 고른 것만 1080p로",
+      "summary": "30초 장면 기준 초안 약 $0.42, 최종본 약 $2.16으로 추산했다. 단, 이 단가는 출시 주간 프로모션 요금이고 클링 공식 요금표에서는 확인되지 않았다고 밝혔다. 생성 전에 업체가 실제로 돌리는 모델 버전과 그날의 초당 단가를 확인하라는 조언도 담겼다. 글쓴이는 이 모델들을 재판매하는 업체 소속이다.",
+      "source": "Megan Carter (write.as)",
+      "url": "https://write.as/megancartersd3video/all-figures-checked-on-22-december-2026-against-the-links-below",
+      "posted": "2026-12-22"
+    },
+    {
+      "category": "영상",
+      "title": "ElevenLabs 립싱크 API 공개 — 찍어둔 영상의 입 모양만 새 음성에 맞춘다",
+      "summary": "eleven_lipsync_v1은 입과 얼굴 아래쪽만 바꾼다. 1080p 이하는 최대 60분, 4K는 최대 15분까지 처리하고 원본 영상 길이로 과금한다. 유료 플랜은 Dubbing, Image & Video, Flows 안에서도 쓸 수 있다.",
+      "source": "ElevenLabs 체인지로그",
+      "url": "https://elevenlabs.io/docs/changelog/2026/12/21",
+      "posted": "2026-12-21"
+    },
+    {
+      "category": "영상",
+      "title": "Mischief 2 — 소리 포함 5초 영상을 4초 만에 (기존 57초)",
+      "summary": "The Biological Computing Co.가 MiniMax H3를 기반으로 만든 모델이다. 같은 장비(NVIDIA H100 8장)에서 57초 걸리던 5초 영상을 4초에 만들었다고 한다. 회사가 직접 발표한 수치다.",
+      "source": "This Week in All Things AI",
+      "url": "https://goolamabbas.substack.com/p/this-week-in-all-things-ai-week-52",
+      "posted": "2026-12-27"
+    },
+    {
+      "category": "영상",
+      "title": "EverWorld-Omni 1.0 — 영상·소리 동시 생성 공개 모델, 한국은 라이선스 제외",
+      "summary": "MiniMax H3를 미세조정한 33B 모델로 24fps 영상과 32kHz 스테레오 소리를 함께 만든다. 텍스트, 첫·끝 프레임, 레퍼런스 입력을 지원한다. 라이선스 적용 지역에서 한국·미국·EU·영국이 빠져 있어 국내에서 쓰기 전 확인이 필요하다.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0",
+      "posted": "2026-12-23"
+    },
+    {
+      "category": "이미지",
+      "title": "텐센트 Hy Image 3.5 — 투명 배경 출력, 2K 한 장 0.20위안(약 $0.03)",
+      "summary": "텍스트→이미지와 이미지→이미지를 최대 2K로 지원하고 레퍼런스는 5장까지 받는다. 투명 배경 이미지, 세트 이미지 생성, 그림 위에 표시해 고치는 편집이 추가됐다.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/",
+      "posted": "2026-12-17"
+    },
+    {
+      "category": "이미지",
+      "title": "Ideogram 4.6 Layerize — 한 장짜리 이미지를 레이어와 편집 가능한 글자로 분리",
+      "summary": "납작한 이미지를 배경과 투명 레이어로 나누고, 가려진 배경은 채워 넣는다. 가격은 장당 $0.04에 전경 레이어당 $0.03, 최대 $0.94. 2K 이미지 한 장에 약 37초 걸린다. 포스터·썸네일의 글자나 요소만 고칠 때 쓸 만하다.",
+      "source": "XiaoHu.AI",
+      "url": "https://xiaohu.ai/en/article/ideogram-4-6-layerize/",
+      "posted": "2026-12-23"
+    },
+    {
+      "category": "이미지",
+      "title": "나노바나나 3, 기업용 Gemini API로 제공 — 1K 한 장 $0.034",
+      "summary": "가격은 나노바나나 2.1과 같다. 1K·2K를 바로 생성하고 4K는 업스케일로 지원한다. 글자를 고칠 수 있는 레이어 SVG 파일도 API로 출력한다.",
+      "source": "Ulsa",
+      "url": "https://ulsa.ai/en/story/google-launches-nano-banana-3-image-model-for-business-at-0-034-per-KJbYglzCGf",
+      "posted": "2026-12-18"
+    },
+    {
+      "category": "이미지",
+      "title": "Muse Image 2 사용 가이드 — 메타 API 기준 장당 $0.01",
+      "summary": "1:4~4:1 사이 비율을 자유롭게 쓰고 최대 약 460만 화소까지 만든다. 글이 인용한 Intelligence.ai 순위에서는 전체 3위(Elo 1395), 평균 생성 시간은 16.3초다. 자사 서비스에 모델을 넣은 업체의 가이드다.",
+      "source": "Arcads 블로그",
+      "url": "https://www.arcads.ai/blog/muse-image-2-guide",
+      "posted": "2026-12-21"
+    },
+    {
+      "category": "사운드",
+      "title": "Suno Studio 2.1 — 영상 보면서 곡 작업하는 Video Tracks, 보컬 음정 보정",
+      "summary": "영상을 올려 Studio 안에서 바로 음악을 붙일 수 있다. Vocal Tune은 녹음하거나 올린 보컬의 음정을 다듬고, Actions는 스템 분리·MIDI 변환·커버를 바로 실행한다. 보도에 따르면 Premier·Platinum 구독자용이다.",
+      "source": "Suno 릴리스 노트",
+      "url": "https://suno.com/release-notes",
+      "posted": "2026-12-21"
+    },
+    {
+      "category": "사운드",
+      "title": "Suno Spin — 프롬프트 없이 장르·보컬·속도를 바꿔가며 곡 만들기",
+      "summary": "장르를 비율로 섞고 보컬을 남성·여성·듀엣·합창·연주곡 중에서 고른다. iOS·안드로이드 앱 1.101 이상에서 쓸 수 있다. 저장하지 않은 곡은 Spin이 끝나면 사라지니 주의해야 한다.",
+      "source": "Suno 릴리스 노트",
+      "url": "https://suno.com/release-notes",
+      "posted": "2026-12-17"
+    },
+    {
+      "category": "사운드",
+      "title": "ElevenLabs — 텍스트로 설계한 목소리로 노래, Dubbing v2.5 전체 개방",
+      "summary": "유료 플랜에서 프롬프트로 만든 목소리에게 노래를 시킬 수 있고, 가사 있는 완성곡을 다른 언어로 번역해 다시 부르게 할 수 있다. 노래까지 더빙하는 Dubbing v2.5는 모든 워크스페이스의 기본 모델이 됐다.",
+      "source": "ElevenLabs 체인지로그",
+      "url": "https://elevenlabs.io/docs/changelog/2026/12/21",
+      "posted": "2026-12-21"
+    },
+    {
+      "category": "사운드",
+      "title": "NeuTTS Mini-1 — 한국어 포함 9개 언어, 기기 안에서 도는 초소형 TTS",
+      "summary": "인터넷 없이 기기에서 24kHz 음성을 스트리밍한다. 말소리가 나오기까지 중앙값이 안드로이드 48ms, 아이폰 19ms라고 밝혔다. 라이선스는 자체 라이선스(Neuphonic Open License)다.",
+      "source": "Neuphonic 블로그",
+      "url": "https://www.neuphonic.com/blog/introducing-neutts-mini-1",
+      "posted": "2026-12-22"
+    },
+    {
+      "category": "사운드",
+      "title": "Mistral Voxtral 3.1 — TTS 39개 언어·프리셋 목소리 43개",
+      "summary": "Voxtral Mini TTS 3.1은 100만 자당 $13이다. 함께 나온 받아쓰기 모델은 54개 언어를 지원하고 분당 $0.0035부터라 자막 작업에 참고할 만하다.",
+      "source": "Mistral 릴리스 노트",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "posted": "2026-12-21"
+    },
+    {
+      "category": "사운드",
+      "title": "Zyphra ZONOS3-Small — Apache 2.0 공개 음성 모델",
+      "summary": "음성 합성, 받아쓰기, 오디오 이해를 한 모델로 처리한다. 전체 610억 파라미터 중 39억만 활성화되는 구조다. 회사는 이를 기본 체크포인트라고 설명한다.",
+      "source": "Zyphra",
+      "url": "https://zyphra.com/our-work/zonos3-small",
+      "posted": "2026-12-22"
+    }
+  ]
+}
